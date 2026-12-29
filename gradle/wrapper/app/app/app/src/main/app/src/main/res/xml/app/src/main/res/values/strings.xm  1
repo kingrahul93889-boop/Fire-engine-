@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Carrom AI Pro</string>
+    <string name="accessibility_description">Carrom AI Pro uses the Accessibility Service to inject precise touch gestures for the autoplay bot.</string>
+    <string name="start_bot">Start Bot</string>
+    <string name="stop_bot">Stop Bot</string>
+    <string name="mode_fast">Fast</string>
+    <string name="mode_natural">Natural</string>
+    <string name="mode_human">Human</string>
+    <string name="wins">Wins</string>
+    <string name="losses">Losses</string>
+    <string name="win_rate">Win Rate</string>
+</resources>
