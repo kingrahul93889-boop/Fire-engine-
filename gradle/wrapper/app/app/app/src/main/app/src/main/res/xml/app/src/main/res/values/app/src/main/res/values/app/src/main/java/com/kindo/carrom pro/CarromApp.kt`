@@ -1,0 +1,15 @@
+package com.kindo.carrompro
+
+import android.app.Application
+import com.kindo.carrompro.core.StatsManager
+
+class CarromApp : Application() {
+    companion object {
+        lateinit var statsManager: StatsManager
+    }
+
+    override fun onCreate() {
+        super.onCreate()
+        statsManager = StatsManager(this)
+    }
+}
